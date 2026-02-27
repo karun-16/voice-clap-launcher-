@@ -1,4 +1,5 @@
 # 🎤 Voice Clap Launcher
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 A Python desktop assistant that launches Visual Studio Code using an offline wake word and real-time audio event detection.
 
